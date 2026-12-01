@@ -98,7 +98,7 @@ class _AdminPageState extends State<AdminPage> {
                   child: Text(
                     'Administration !',
                     style: GoogleFonts.rubik(
-                      fontSize: 30.sp,
+                      fontSize: 36.sp,
                       fontWeight: FontWeight.w400,
                       color: Theme.of(context).colorScheme.secondary,
                     ),
@@ -111,7 +111,7 @@ class _AdminPageState extends State<AdminPage> {
                 Container(
                   padding: EdgeInsets.symmetric(horizontal: 20.w),
                   child: Text(
-                    "Si vous voulez un compte administrateur, \nveuillez contacter le développeur.",
+                    "Si vous voulez un compte administrateur, veuillez contacter le développeur.",
                     style: GoogleFonts.notoSans(
                       fontSize: 14.sp,
                       color: Colors.red,

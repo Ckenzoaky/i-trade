@@ -30,7 +30,7 @@ class _GetStartedPageState extends State<GetStartedPage> {
             'iTrad',
             style: GoogleFonts.rubik(
               fontSize: 26.sp,
-              fontWeight: FontWeight.w600,
+              fontWeight: FontWeight.w700,
               color: Colors.white,
             ),
           ),

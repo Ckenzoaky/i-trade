@@ -40,9 +40,9 @@ class Screen3 extends StatelessWidget {
             "Contactez facilement les vendeurs discutez \nou appelez directement via WhatsApp \npour finaliser l'affaire.",
             textAlign: TextAlign.center,
             style: GoogleFonts.notoSans(
-              fontSize: 14.sp,
+              fontSize: 13.sp,
               fontWeight: FontWeight.w700,
-              color: Colors.black54,
+              color: Colors.grey[500],
             ),
           ),
         ),

@@ -30,7 +30,11 @@ class UserInfo extends StatelessWidget {
         child: Container(
           decoration: BoxDecoration(),
           margin: EdgeInsets.only(right: 20),
-          child: Icon(Icons.settings, size: 30.sp),
+          child: Icon(
+            Icons.settings,
+            size: 30.sp,
+            color: Theme.of(context).colorScheme.secondary,
+          ),
         ),
       ),
     );

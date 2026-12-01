@@ -154,8 +154,8 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
             child: Container(
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.only(
-                  bottomLeft: Radius.circular(25.r),
-                  bottomRight: Radius.circular(25.r),
+                  bottomLeft: Radius.circular(50.r),
+                  bottomRight: Radius.circular(50.r),
                 ),
                 color: Theme.of(context).colorScheme.primary,
               ),
@@ -165,11 +165,11 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
               child: Column(
                 children: [
                   //espacement entre les deux parties
-                  SizedBox(height: 50.h),
+                  SizedBox(height: 60.h),
                   //classe userinfo
                   UserInfo(),
                   //espacement entre les deux parties
-                  SizedBox(height: 20.h),
+                  SizedBox(height: 10.h),
                   //espacement entre les deux parties
                   //mise en place du contenu mon espace
                   Column(
@@ -181,8 +181,8 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                           child: Text(
                             'Bienvenue sur votre espace',
                             style: GoogleFonts.rubik(
-                              fontSize: 22.sp,
-                              fontWeight: FontWeight.w500,
+                              fontSize: 24.sp,
+                              fontWeight: FontWeight.w400,
                               color: Colors.white,
                             ),
                           ),
@@ -192,9 +192,9 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                       Text(
                         _userEmail ?? 'No Email',
                         style: GoogleFonts.rubik(
-                          fontSize: 20.sp,
-                          fontWeight: FontWeight.w500,
-                          color: Colors.white60,
+                          fontSize: 22.sp,
+                          fontWeight: FontWeight.w600,
+                          color: Colors.grey[500],
                         ),
                       ),
                     ],
@@ -216,8 +216,8 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                 Text(
                   'Que voulez vous faire ?',
                   style: GoogleFonts.rubik(
-                    fontSize: 18.sp,
-                    fontWeight: FontWeight.w500,
+                    fontSize: 20.sp,
+                    fontWeight: FontWeight.w400,
                     color: Theme.of(context).colorScheme.secondary,
                   ),
                 ),
@@ -233,7 +233,7 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                       // premier boutons
                       MyElevatedButton(
                         // ajout de texte au bouton
-                        text: 'Ajouter un Produit',
+                        text: 'Nouveau Produits',
                         onTap: () {
                           // navigation vers la page ajouter un produit
                           Navigator.push(
@@ -269,7 +269,6 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                 Spacer(),
                 // mise en place du bouton deconnexion
                 SizedBox(
-                  width: double.infinity,
                   child: ElevatedButton(
                     onPressed: _isLoading ? null : _singOut,
                     style: ElevatedButton.styleFrom(
@@ -277,11 +276,11 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                       foregroundColor: Colors.white,
                       elevation: 0,
                       padding: EdgeInsets.symmetric(
-                        horizontal: 90.w,
+                        horizontal: 80.w,
                         vertical: 12.h,
                       ),
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10.r),
+                        borderRadius: BorderRadius.circular(50.r),
                       ),
                     ),
 
@@ -334,7 +333,7 @@ class _MyEspaceAdmiState extends State<MyEspaceAdmi> {
                     ),
                   ),
                 ),*/
-                SizedBox(height: 10.h),
+                SizedBox(height: 20.h),
               ],
             ),
           ),

@@ -42,9 +42,9 @@ class Screen1 extends StatelessWidget {
             "Decouvrez des appareils de haute qualité \nprêts à être échangés ou achetés  \nselon vos besoins ",
             textAlign: TextAlign.center,
             style: GoogleFonts.notoSans(
-              fontSize: 14.sp,
+              fontSize: 13.sp,
               fontWeight: FontWeight.w700,
-              color: Colors.black54,
+              color: Colors.grey[500],
             ),
           ),
         ),

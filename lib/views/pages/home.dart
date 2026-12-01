@@ -98,9 +98,13 @@ class _HomeState extends State<Home> {
                     // mise en place du conteneur la taille et la couleur
                     return Container(
                       width: double.infinity,
-                      height: 400.h,
+                      height: 440.h,
                       color: Colors.white,
-                      padding: EdgeInsets.only(top: 20.h, left: 15.w),
+                      padding: EdgeInsets.only(
+                        top: 15.h,
+                        left: 15.w,
+                        right: 15.w,
+                      ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -110,19 +114,21 @@ class _HomeState extends State<Home> {
                             'Avis de non responsabilité :',
                             style: GoogleFonts.rubik(
                               fontSize: 18.sp,
-                              fontWeight: FontWeight.w600,
+                              fontWeight: FontWeight.w700,
                               color: Colors.red,
                             ),
                           ),
-                          SizedBox(height: 25.h),
+                          SizedBox(height: 15.h),
                           // affiche du message
                           Text(
-                            "iTrade agit en tant que plateforme de mise en \nrelation pour faciliter les échanges et les achats \nentre utilisateurs. \nNous ne garantissons pas la qualité, le bon \nfonctionnement ou l'authenticité des appareils \néchangés ou vendus sur la plateforme. \n\nIl est de la responsabilité de chaque utilisateur de \nvérifier soigneusement l'état des produits avant de \nconclure une transaction. \niTrade décline toute responsabilité en cas de \ndéfaillance, de dommage ou de dysfonctionnement \ndes appareils échangés ou achetés vie l'application. \n\nSoyez vigilant et n'hésitez pas à poser des \nquestions et à tester les appareils avant d'acheter \nou d'effectuer un échange.",
+                            "iTrade agit en tant que plateforme de mise en relation pour faciliter les échanges et les achats entre utilisateurs. Nous ne garantissons pas la qualité, le bon fonctionnement ou l'authenticité des appareils échangés ou vendus sur la plateforme. \n\nIl est de la responsabilité de chaque utilisateur de vérifier soigneusement l'état des produits avant de conclure une transaction. iTrad décline toute responsabilité en cas de défaillance, de dommage ou de dysfonctionnement des appareils échangés ou achetés vie l'application. \n\nSoyez vigilant et n'hésitez pas à poser des questions et à tester les appareils avant d'acheter ou d'effectuer un échange.",
                             style: GoogleFonts.notoSans(
+                              letterSpacing: 0.5,
                               fontSize: 12.sp,
                               fontWeight: FontWeight.w700,
-                              color: Colors.black54,
+                              color: Colors.grey[600],
                             ),
+                            textAlign: TextAlign.start,
                           ),
                         ],
                       ),

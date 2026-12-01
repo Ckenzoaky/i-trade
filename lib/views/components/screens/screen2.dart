@@ -40,9 +40,9 @@ class Screen2 extends StatelessWidget {
             "Parcourez notre large sélèction d'appareils \nmis en troc ou en achat à moindre cout. \nEt en quelques clics !",
             textAlign: TextAlign.center,
             style: GoogleFonts.notoSans(
-              fontSize: 14.sp,
+              fontSize: 13.sp,
               fontWeight: FontWeight.w700,
-              color: Colors.black54,
+              color: Colors.grey[500],
             ),
           ),
         ),
